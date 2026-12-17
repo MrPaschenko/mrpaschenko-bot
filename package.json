@@ -9,12 +9,12 @@
   "devDependencies": {
     "@types/node": "*",
     "eslint": "*",
-    "ts-node": "*",
+    "tsx": "*",
     "typescript": "*"
   },
   "scripts": {
     "build": "tsc",
     "start": "node dist/bot.js",
-    "dev": "ts-node src/bot.ts"
+    "dev": "tsx src/bot.ts"
   }
 }
